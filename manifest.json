@@ -1,0 +1,40 @@
+{
+  "name": "ncbiagent",
+  "display_name": "NCBIAgent",
+  "description": "MCP access to NCBI E-utilities, GEO, SRA metadata, and sequence/database lookup endpoints for reproducible biomedical data discovery.",
+  "version": "0.1.0",
+  "entry_point": "ncbiagent",
+  "repository": "https://github.com/BaranziniLab/NCBIAgent",
+  "license": "Apache-2.0",
+  "tools_count": 6,
+  "env_vars": [
+    {
+      "key": "NCBI_EMAIL",
+      "required": false,
+      "auto_propagate": true,
+      "description": "Contact email for NCBI E-utilities requests",
+      "secret": false
+    },
+    {
+      "key": "NCBI_API_KEY",
+      "required": false,
+      "auto_propagate": false,
+      "description": "Optional NCBI API key for higher rate limits",
+      "secret": true
+    },
+    {
+      "key": "NCBI_LOG_LEVEL",
+      "required": false,
+      "auto_propagate": true,
+      "default": "INFO",
+      "description": "Logging level",
+      "secret": false
+    }
+  ],
+  "skills": [
+    {
+      "name": "ncbi-database-access",
+      "description": "Use NCBIAgent for NCBI databases workflows, provenance, and guarded tool/API access."
+    }
+  ]
+}

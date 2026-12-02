@@ -1,10 +1,12 @@
-# NCBIAgent
+# NCBI
 
-Final release. NCBI E-utilities and BLAST lookups, now part of Public Bio Databases (UnifiedPublicDatabaseLookupAgent), which replaces this extension. It keeps working until you switch, and gets no further updates.
+A Biorouter extension for NCBI E-utilities and BLAST.
+
+Final release. NCBI E-utilities and BLAST lookups, now part of Public Bio Databases, which replaces this extension. It keeps working until you switch, and gets no further updates.
 
 Current version: **0.2.0**
 
-> **Sunset.** NCBIAgent is now part of Public Bio Databases (BAAM id unifiedpublicdatabaselookupagent). This extension gets no further updates. Why: NCBI E-utilities and BLAST are now part of Public Bio Databases, together with UniProt, Ensembl and ClinPGx. Use instead: Install Public Bio Databases from BAAM and use publicdb_get on its ncbi and blast targets.
+> **Sunset.** NCBI is now part of Public Bio Databases (BAAM id unifiedpublicdatabaselookupagent). This extension gets no further updates. Why: NCBI E-utilities and BLAST are now part of Public Bio Databases, together with UniProt, Ensembl and ClinPGx. Use instead: Install Public Bio Databases from BAAM and use publicdb_get on its ncbi and blast targets.
 
 This is a Biorouter extension (a `.brxt` bundle) built on the BRXT adapter kit
 1.0.0. Install it from BAAM in Biorouter, or from a file:
